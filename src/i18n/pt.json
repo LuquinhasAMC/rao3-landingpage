@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "RAO3",
+    "description": "Leitor gratuito e de código aberto para fanfics do Archive of Our Own no Android. Leia offline, continue de onde parou e traduza capítulos no próprio aparelho."
+  },
+  "nav": {
+    "home": "Início",
+    "features": "Recursos",
+    "about": "Sobre",
+    "privacy": "Privacidade",
+    "download": "Baixar",
+    "open_menu": "Abrir navegação",
+    "switch_language": "Mudar para inglês"
+  },
+  "hero": {
+    "title": "O AO3 de sempre, mas o visual repaginado.",
+    "body": "O RAO3 é um leitor não-oficial do AO3 para android, construído em React e Capacitor, trazendo uma experiência mais confortável e simples para sua leitura.",
+    "download": "Baixar APK",
+    "repo": "Ver no GitHub",
+    "version": "Versão {{version}}",
+    "stars_one": "{{count}} estrela",
+    "stars_other": "{{count}} estrelas"
+  },
+  "features": {
+    "title": "O que o RAO3 tem para lhe oferecer?",
+    "body": "Veja alguns dos recursos principais disponíveis dentro do app. Novos recursos e funcionalidades podem ser adicionados no futuro além de mudanças leves ou drásticas nos já existentes.",
+    "offline_title": "Leitura offline",
+    "offline_body": "Baixe capítulos inteiros e abra quando quiser, mesmo sem internet.",
+    "translation_title": "Tradução no aparelho",
+    "translation_body": "Baixe um modelo de idioma uma vez e traduza capítulos localmente, sem enviar texto para servidores.",
+    "library_title": "Biblioteca e histórico",
+    "library_body": "Salve obras, marque o progresso e volte exatamente de onde parou.",
+    "reading_title": "Ajustes de leitura",
+    "reading_body": "Escolha fonte, entrelinha e largura do texto, com tema claro, escuro ou preto."
+  },
+  "about": {
+    "title": "O que é o RAO3?",
+    "p1": "O RAO3 é um leitor não-oficial do <ao3>AO3</ao3> para android construído em <react>React</react> e junto ao framework <capacitor>Capacitor</capacitor>, desenvolvido utilizando IA mas com um design de interface elaborado inteiramente por <author>LuquinhasAMC</author>.",
+    "p2": "Este projeto não visa substituir o <ao3>AO3</ao3> ou fazer com que o mesmo seja ofuscado, o intuito é apenas criar uma interface mais simples e moderna ao serviço disponível, então, quero enfatizar e incentivar com que você (se possível) faça uma <donate>doação</donate> a fundação <otw>OTW</otw> dona dos direitos do <ao3>AO3</ao3>.",
+    "note": "Este projeto é independente e não possui vínculos com a <otw>OTW</otw>.",
+    "tech_title": "Tecnologias usadas",
+    "tech": {
+      "react": "Biblioteca que monta a interface do app.",
+      "capacitor": "Camada nativa que roda o app no Android.",
+      "typescript": "Tipagem em todo o código do projeto.",
+      "vite": "Servidor de desenvolvimento e build.",
+      "tailwind": "Estilos utilitários da interface.",
+      "shadcn": "Componentes de interface sobre Radix UI.",
+      "router": "Navegação entre as telas do app.",
+      "i18n": "Textos em português e inglês."
+    },
+    "credits_title": "Créditos",
+    "credits": {
+      "design": "Interface e design",
+      "dev": "Desenvolvimento",
+      "content": "Serviço e conteúdo",
+      "donations": "Doações",
+      "framework": "Framework",
+      "native": "Camada nativa",
+      "build": "Build e dev server",
+      "styles": "Estilos",
+      "components": "Componentes",
+      "icons": "Ícones",
+      "state": "Estado",
+      "router": "Rotas",
+      "i18n": "Textos e idiomas",
+      "translate": "Tradução no aparelho",
+      "parser": "Leitura de HTML",
+      "http": "Requisições HTTP",
+      "sanitize": "Sanitização",
+      "font": "Fonte",
+      "tests": "Testes",
+      "toast": "Notificações"
+    }
+  },
+  "privacy": {
+    "title": "Privacidade de uso",
+    "updated": "Última atualização: 6 de dezembro de 2026 · vale para o RAO3 1.0.2",
+    "intro": "O RAO3 funciona sem conta e sem coletar dados pessoais. Esta página explica o que fica no seu aparelho, o que sai dele e para onde vai.",
+    "s1_title": "O que o app não faz",
+    "s1": "Não há cadastro, login, anúncios, rastreadores ou analytics. O RAO3 não mantém servidor próprio de dados e nada do que você lê é enviado para o desenvolvedor.",
+    "s2_title": "O que fica no seu aparelho",
+    "s2_intro": "Tudo o que o app salva continua na memória local do celular:",
+    "s2_l1": "Histórico de leitura, favoritos e o progresso de cada obra.",
+    "s2_l2": "Cópias de capítulos, buscas e dados de obras em cache para abrir mais rápido ou sem internet.",
+    "s2_l3": "Traduções já geradas e os modelos de idioma baixados.",
+    "s2_l4": "Ajustes de leitura, tema e idioma.",
+    "s2_outro": "Esses dados podem ser apagados a qualquer momento nas opções de armazenamento dos ajustes do app, e também somem ao desinstalar o RAO3.",
+    "s3_title": "Conexões de rede",
+    "s3_intro": "Para funcionar, o app se conecta apenas a:",
+    "s3_l1": "<ao3>archiveofourown.org</ao3> — para buscar obras, abrir capítulos e baixar o conteúdo que você lê, como um navegador faria.",
+    "s3_l2": "<repo>api.github.com</repo> — para verificar se existe uma versão nova publicada do app.",
+    "s3_l3": "Google Play Services — somente quando você baixa um modelo de tradução do ML Kit.",
+    "s3_outro": "Como qualquer acesso à internet, essas requisições levam o endereço IP e dados técnicos da conexão, tratados conforme a política de privacidade de cada serviço.",
+    "s4_title": "Tradução no aparelho",
+    "s4": "A tradução usa o ML Kit do Google rodando no próprio aparelho. O texto dos capítulos não sai do celular: o modelo do idioma (cerca de 30 MB) é baixado uma vez e a tradução acontece localmente. Você pode apagar o modelo e as traduções salvas quando quiser, nos ajustes do app.",
+    "s5_title": "Links e compartilhamento",
+    "s5": "Links para o AO3, para as doações da OTW e para as versões do app abrem no navegador do sistema. Ao compartilhar uma obra, o texto vai para o app escolhido na folha de compartilhamento do Android — o RAO3 não guarda esse envio.",
+    "s6_title": "Alterações nesta política",
+    "s6": "Se o app passar a tratar dados de outra forma, esta página será atualizada junto com a nova versão. O histórico de mudanças fica público no <repo>repositório do projeto</repo>.",
+    "s7_title": "Contato",
+    "s7": "Dúvidas sobre privacidade podem ser abertas como issue no <issues>GitHub do projeto</issues>."
+  },
+  "footer": {
+    "releases": "Versões",
+    "issues": "Reportar problema",
+    "privacy": "Privacidade"
+  },
+  "notfound": {
+    "title": "Página não encontrada",
+    "body": "O endereço que você abriu não existe neste site. Confira o link ou volte para o início.",
+    "home": "Voltar ao início"
+  }
+}

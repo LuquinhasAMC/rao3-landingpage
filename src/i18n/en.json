@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "RAO3",
+    "description": "Free, open-source reader for Archive of Our Own fanfics on Android. Read offline, pick up where you left off and translate chapters on your device."
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "about": "About",
+    "privacy": "Privacy",
+    "download": "Download",
+    "open_menu": "Open navigation",
+    "switch_language": "Switch to Portuguese"
+  },
+  "hero": {
+    "title": "The AO3 you know, with a fresh new look.",
+    "body": "RAO3 is an unofficial AO3 reader for Android, built with React and Capacitor, bringing a more comfortable and simple experience to your reading.",
+    "download": "Download APK",
+    "repo": "View on GitHub",
+    "version": "Version {{version}}",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars"
+  },
+  "features": {
+    "title": "What does RAO3 have to offer you?",
+    "body": "Take a look at some of the main features available inside the app. New features and functionality may be added in the future, along with minor or drastic changes to the existing ones.",
+    "offline_title": "Offline reading",
+    "offline_body": "Download whole chapters and open them whenever you want, even without internet.",
+    "translation_title": "On-device translation",
+    "translation_body": "Download a language model once and translate chapters locally, without sending text to servers.",
+    "library_title": "Library and history",
+    "library_body": "Save works, track your progress and pick up exactly where you stopped.",
+    "reading_title": "Reading settings",
+    "reading_body": "Pick the font, line spacing and text width, with a light, dark or black theme."
+  },
+  "about": {
+    "title": "What is RAO3?",
+    "p1": "RAO3 is an unofficial <ao3>AO3</ao3> reader for Android built with <react>React</react> and the <capacitor>Capacitor</capacitor> framework, developed using AI but with an interface design crafted entirely by <author>LuquinhasAMC</author>.",
+    "p2": "This project does not aim to replace <ao3>AO3</ao3> or overshadow it; the goal is simply to create a simpler, more modern interface for the service that is already available, so I want to emphasize and encourage you (if possible) to make a <donate>donation</donate> to the <otw>OTW</otw> foundation, owner of the rights to <ao3>AO3</ao3>.",
+    "note": "This project is independent and has no ties to the <otw>OTW</otw>.",
+    "tech_title": "Technologies used",
+    "tech": {
+      "react": "Library that builds the app interface.",
+      "capacitor": "Native layer that runs the app on Android.",
+      "typescript": "Types across the whole project.",
+      "vite": "Dev server and build tool.",
+      "tailwind": "Utility styles for the interface.",
+      "shadcn": "Interface components built on Radix UI.",
+      "router": "Navigation between the app screens.",
+      "i18n": "Text in Portuguese and English."
+    },
+    "credits_title": "Credits",
+    "credits": {
+      "design": "Interface and design",
+      "dev": "Development",
+      "content": "Service and content",
+      "donations": "Donations",
+      "framework": "Framework",
+      "native": "Native layer",
+      "build": "Build and dev server",
+      "styles": "Styles",
+      "components": "Components",
+      "icons": "Icons",
+      "state": "State",
+      "router": "Routing",
+      "i18n": "Text and languages",
+      "translate": "On-device translation",
+      "parser": "HTML parsing",
+      "http": "HTTP requests",
+      "sanitize": "Sanitization",
+      "font": "Font",
+      "tests": "Tests",
+      "toast": "Notifications"
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: December 6, 2026 · applies to RAO3 1.0.2",
+    "intro": "RAO3 works without an account and without collecting personal data. This page explains what stays on your device, what leaves it and where it goes.",
+    "s1_title": "What the app does not do",
+    "s1": "There is no sign-up, login, ads, trackers or analytics. RAO3 keeps no data server of its own, and nothing you read is sent to the developer.",
+    "s2_title": "What stays on your device",
+    "s2_intro": "Everything the app saves stays in the phone's local storage:",
+    "s2_l1": "Reading history, favourites and the progress of each work.",
+    "s2_l2": "Cached copies of chapters, searches and work data so they open faster or without internet.",
+    "s2_l3": "Translations already generated and downloaded language models.",
+    "s2_l4": "Reading, theme and language settings.",
+    "s2_outro": "You can erase this data at any time in the app's storage settings, and uninstalling RAO3 removes it too.",
+    "s3_title": "Network connections",
+    "s3_intro": "To work, the app connects only to:",
+    "s3_l1": "<ao3>archiveofourown.org</ao3> — to search works, open chapters and fetch the content you read, just like a browser would.",
+    "s3_l2": "<repo>api.github.com</repo> — to check whether a newer version of the app has been published.",
+    "s3_l3": "Google Play Services — only when you download an ML Kit translation model.",
+    "s3_outro": "As with any internet access, these requests carry the IP address and technical connection data, handled under each service's own privacy policy.",
+    "s4_title": "Translation on the device",
+    "s4": "Translation uses Google's ML Kit running on the device itself. Chapter text never leaves the phone: the language model (about 30 MB) is downloaded once and translation happens locally. You can remove the model and saved translations whenever you want in the app settings.",
+    "s5_title": "Links and sharing",
+    "s5": "Links to AO3, OTW donations and app releases open in the system browser. When you share a work, the text goes to the app you pick in Android's share sheet — RAO3 does not keep that submission.",
+    "s6_title": "Changes to this policy",
+    "s6": "If the app starts handling data differently, this page will be updated together with the new version. The change history is public in the <repo>project repository</repo>.",
+    "s7_title": "Contact",
+    "s7": "Privacy questions can be opened as an issue on the <issues>project's GitHub</issues>."
+  },
+  "footer": {
+    "releases": "Releases",
+    "issues": "Report an issue",
+    "privacy": "Privacy"
+  },
+  "notfound": {
+    "title": "Page not found",
+    "body": "The address you opened does not exist on this site. Check the link or go back to the start.",
+    "home": "Back to home"
+  }
+}
